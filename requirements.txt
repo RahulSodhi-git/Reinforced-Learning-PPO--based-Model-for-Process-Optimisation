@@ -1,0 +1,25 @@
+# Core numerics
+numpy
+pandas
+
+# Deep learning (digital-twin GRU/LSTM + PPO policy networks)
+torch
+
+# Classical ML (fallback thermal models, scalers, nearest-neighbour analog)
+scikit-learn
+
+# Reinforcement learning
+gymnasium
+stable-baselines3
+
+# Experiment tracking (optional — training runs without it)
+mlflow
+
+# Dashboard / visualisation
+streamlit
+plotly
+
+# ONNX export for on-machine (C#) deployment
+onnx
+onnxruntime
+# onnxruntime-training  # needed only for the V3 trainable-graph export
