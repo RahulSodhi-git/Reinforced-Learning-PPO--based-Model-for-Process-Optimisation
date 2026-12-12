@@ -1,4 +1,10 @@
-# Reinforcement-Learning (PPO) Controller for Tire-Curing Press Pre-Warming
+<p align="center"><img src="assets/animated-control-pipeline.svg" alt="Animated industrial PPO control pipeline" width="100%"></p>
+
+# PPO Controller for Tire-Curing Press Pre-Warming
+
+<p align="center"><strong>A learned digital twin, specialist PPO policies, and deployable ONNX control.</strong></p>
+
+<p align="center"><img alt="PPO" src="https://img.shields.io/badge/RL-PPO-8A2BE2"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-digital%20twin-EE4C2C?logo=pytorch&logoColor=white"> <img alt="ONNX" src="https://img.shields.io/badge/ONNX-deployment-005CED?logo=onnx&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-simulator-FF4B4B?logo=streamlit&logoColor=white"></p>
 
 A reinforcement-learning system that learns to **pre-warm tire-curing presses** —
 driving each press from a cold/warm start up to its target curing temperature as
